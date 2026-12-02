@@ -5,7 +5,7 @@
 **The all-in-one community bot with a web dashboard**
 Moderation, tickets, a level system with XP games, logs, statistics and a lot more. Free to use, in German and English, GDPR compliant.
 
-[**➕ Invite Cookie**](https://discord.com/oauth2/authorize?client_id=1332667194412236892&permissions=2253294931537655&integration_type=0&scope=bot+applications.commands) ·
+[**➕ Invite Cookie**](https://discord.com/oauth2/authorize?client_id=1332667194412236892&permissions=8&integration_type=0&scope=bot+applications.commands) ·
 [**🌐 Dashboard**](https://discord.dantedi.de) ·
 [**🗳️ top.gg**](https://top.gg/bot/1332667194412236892) ·
 [**🐞 Report a bug**](../../issues/new/choose)
@@ -15,7 +15,7 @@ Moderation, tickets, a level system with XP games, logs, statistics and a lot mo
 </div>
 
 > [!NOTE]
-> **Cookie is not open source.** This repository contains no source code. It has everything you want to know before inviting Cookie: features, required permissions, privacy, changelog and how to get support.
+> **Cookie is not open source.** This repository contains no source code. It has everything you want to know before inviting Cookie: features, privacy, changelog and how to get support.
 
 ---
 
@@ -43,7 +43,6 @@ After you invite Cookie, it reaches out to you and, if you like, creates a priva
 Cookie is free at its core, every module works with fair limits. **Pro** (€7.99 per month per server) lifts the limits and unlocks extras, **Pro+** (€9.99 per month) also gives Cookie its own profile on your server. Details on the [upgrade page](https://discord.dantedi.de/upgrade).
 
 ## 🔐 Trust & transparency
-- **[Required permissions](PERMISSIONS.md):** Cookie doesn't ask for Administrator, only for the permissions it really needs, each one explained.
 - **[Privacy](PRIVACY.md):** What is stored, for how long, and how members view and delete their data themselves.
 - **[Changelog](CHANGELOG.md):** Every update is public (in German).
 - **[Security](SECURITY.md):** How to report a vulnerability.

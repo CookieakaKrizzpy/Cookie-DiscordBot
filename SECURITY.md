@@ -9,4 +9,3 @@ Bitte melde Sicherheitslücken **nicht** öffentlich als Issue, sondern vertraul
 - Jede Einstellung wird bei jeder Anfrage gegen deine Rechte auf dem Server geprüft. *Every setting is checked against your server permissions on every request.*
 - Interne Schnittstellen sind von außen nicht erreichbar. *Internal APIs are not reachable from the outside.*
 - Wer was an Cookie geändert hat, steht im Änderungsprotokoll, auf Wunsch auch in einem Kanal deines Servers. *Changes to Cookie are logged and can be posted to a channel on your server.*
-- Cookie fragt nicht nach Administrator, siehe [Rechte](PERMISSIONS.md). *Cookie doesn't ask for Administrator, see [permissions](PERMISSIONS.md).*

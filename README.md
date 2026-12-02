@@ -5,7 +5,7 @@
 **Der All-in-One Community Bot mit Web-Dashboard**
 Moderation, Tickets, Levelsystem mit XP-Spielen, Logs, Statistiken und vieles mehr. Kostenlos nutzbar, auf Deutsch und Englisch, DSGVO-konform.
 
-[**➕ Cookie einladen**](https://discord.com/oauth2/authorize?client_id=1332667194412236892&permissions=2253294931537655&integration_type=0&scope=bot+applications.commands) ·
+[**➕ Cookie einladen**](https://discord.com/oauth2/authorize?client_id=1332667194412236892&permissions=8&integration_type=0&scope=bot+applications.commands) ·
 [**🌐 Dashboard**](https://discord.dantedi.de) ·
 [**🗳️ top.gg**](https://top.gg/bot/1332667194412236892) ·
 [**🐞 Fehler melden**](../../issues/new/choose)
@@ -15,7 +15,7 @@ Moderation, Tickets, Levelsystem mit XP-Spielen, Logs, Statistiken und vieles me
 </div>
 
 > [!NOTE]
-> **Cookie ist nicht quelloffen.** Dieses Repository enthält keinen Quellcode. Hier findest du alles, was du vor dem Einladen wissen willst: Funktionen, benötigte Rechte, Datenschutz, Changelog und den Weg zum Support.
+> **Cookie ist nicht quelloffen.** Dieses Repository enthält keinen Quellcode. Hier findest du alles, was du vor dem Einladen wissen willst: Funktionen, Datenschutz, Changelog und den Weg zum Support.
 
 ---
 
@@ -43,7 +43,6 @@ Nach dem Einladen meldet sich Cookie bei dir und legt auf Wunsch einen privaten 
 Cookie ist im Kern kostenlos, alle Module sind mit fairen Grenzen nutzbar. **Pro** (7,99 € im Monat pro Server) hebt die Grenzen auf und schaltet Extras frei, **Pro+** (9,99 € im Monat) gibt Cookie zusätzlich ein eigenes Profil auf deinem Server. Details auf der [Upgrade-Seite](https://discord.dantedi.de/upgrade).
 
 ## 🔐 Vertrauen & Transparenz
-- **[Benötigte Rechte](PERMISSIONS.md):** Cookie fragt nicht nach Administrator, sondern nur nach den Rechten, die er wirklich braucht, mit Begründung für jedes einzelne.
 - **[Datenschutz](PRIVACY.md):** Was gespeichert wird, wie lange, und wie Mitglieder ihre Daten selbst einsehen und löschen.
 - **[Changelog](CHANGELOG.md):** Jedes Update öffentlich nachvollziehbar.
 - **[Sicherheit](SECURITY.md):** So meldest du eine Sicherheitslücke.
