@@ -1,0 +1,22 @@
+name: 💡 Wunsch oder Idee · Feature request
+description: Eine neue Funktion oder Verbesserung vorschlagen. Suggest a new feature or improvement.
+labels: ["wunsch"]
+body:
+  - type: input
+    id: bereich
+    attributes:
+      label: Bereich · Area
+      description: z. B. Levelsystem, Tickets, Moderation, Dashboard · e.g. level system, tickets, moderation, dashboard
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: Deine Idee · Your idea
+      description: Was soll Cookie können und wofür brauchst du das? · What should Cookie do and why do you need it?
+    validations:
+      required: true
+  - type: textarea
+    id: alternativ
+    attributes:
+      label: Wie löst du es bisher? · How do you solve it today?

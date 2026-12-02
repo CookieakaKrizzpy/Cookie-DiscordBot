@@ -1,0 +1,38 @@
+name: 🐞 Fehler melden · Bug report
+description: Etwas funktioniert nicht wie erwartet. Something doesn't work as expected.
+labels: ["fehler"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke fürs Melden! Bitte keine Passwörter, Tokens oder privaten Daten anderer Mitglieder hier eintragen.
+        *Thanks for reporting! Please don't post passwords, tokens or private data of other members here.*
+  - type: input
+    id: bereich
+    attributes:
+      label: Bereich · Area
+      description: z. B. Levelsystem, Tickets, Logging, Dashboard · e.g. level system, tickets, logging, dashboard
+    validations:
+      required: true
+  - type: textarea
+    id: was
+    attributes:
+      label: Was ist passiert? · What happened?
+      description: Was hast du gemacht, was ist passiert, was hättest du erwartet? · What did you do, what happened, what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: befehl
+    attributes:
+      label: Befehl oder Seite · Command or page
+      placeholder: /level, Dashboard → XP-Spiele …
+  - type: input
+    id: zeit
+    attributes:
+      label: Wann ungefähr? · Roughly when?
+      placeholder: 02.12.2026, 21:30
+  - type: input
+    id: server
+    attributes:
+      label: Server-ID (optional)
+      description: Hilft beim Nachsehen. Rechtsklick auf den Server → Server-ID kopieren (Entwicklermodus). · Helps to look into it.

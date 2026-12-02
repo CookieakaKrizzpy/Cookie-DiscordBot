@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🛡️ Sicherheitslücke melden · Report a vulnerability
+    url: https://github.com/CookieakaKrizzpy/Cookie-DiscordBot/security/advisories/new
+    about: Bitte vertraulich melden, nicht als Issue. Please report privately, not as an issue.
+  - name: 🌐 Dashboard
+    url: https://discord.dantedi.de
+    about: Einstellungen für deinen Server. Settings for your server.
