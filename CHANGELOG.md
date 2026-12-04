@@ -2,6 +2,31 @@
 
 Alle Updates von Cookie, neueste zuerst. Auch in Discord mit `/changelog` und in Cookie-News.
 
+## 3.3 · 04.12.2026 · Ticket-Bewertungen, Blackjack & Einspruch gegen Bann
+
+- **Neu:** Tickets: Frage „Gelöst?“ an den Ersteller. Ja schließt das Ticket, Nein holt das Team zurück, ohne Antwort schließt Cookie nach einer pro Panel einstellbaren Wartezeit
+- **Neu:** Tickets: nach dem Schließen bewertet der Ersteller per Privatnachricht mit 1 bis 5 Sternen, auf Wunsch mit Kommentar
+- **Neu:** Tickets: Statistik pro Teammitglied und Kategorie mit erster Antwortzeit und Bewertungen, in `/ticket stats` und im Dashboard
+- **Neu:** Moderation: Einspruch gegen einen Bann. Gebannte stellen ihn per Knopf in der Bann-Nachricht, das Team nimmt an, lehnt ab oder fragt nach, im eigenen Kanal oder im Dashboard
+- **Neu:** XP-Spiele: Blackjack am Automaten (Pro). Karten als Bild, ziehen, stehen, verdoppeln, teilen und aufgeben
+- **Neu:** XP-Spiele: eigenes Modul mit eigener Kachel im Dashboard und `/xpspiele`
+- **Neu:** Level-System: XP-Verlauf pro Mitglied mit Filter und Zeitraum, dazu Top 10 der XP-Spiele mit Verlauf pro Tag und den letzten Spielen, in Discord und im Dashboard
+- **Neu:** Level-System: Level-Verlust wird gemeldet, zurückgeholte Level heißen „wieder da“ statt erneut Level Up, auf Wunsch mit Sprüchen von Cookie
+- **Neu:** Level-System: Sperren gegen XP-Verschieben. Server-Owner sperren Mitglieder für Wettduelle (dauerhaft, 7, 30 oder 90 Tage) und schließen sie von XP-Events aus
+- **Neu:** Vote-Belohnungen in Stufen nach Streak (×1,1 bis ×1,3, 50 bis 100 XP), ein Joker pro Woche für einen verpassten Tag und das neue Abzeichen Dauerwähler (14 Tage)
+- **Neu:** Cookie-News: ein Kanal für Updates, Einstellungen, Module und XP-Events, einzeln wählbar. Wer was an Cookie geändert hat (Discord und Dashboard), auf Wunsch in einem eigenen Kanal
+- **Neu:** Logging: jedes Ereignis einzeln wählbar, im Dashboard und in `/logging`
+- **Verbessert:** Einrichtung: nach dem Einladen meldet sich Cookie per Privatnachricht und legt auf Wunsch einen privaten `#cookie`-Kanal mit Anleitung an, Vorlagen aktualisiert
+- **Verbessert:** XP-Spiele: zusätzliche feste Obergrenze für den Tagesgewinn in XP, während eines offenen Blackjack-Spiels sind andere Spiele und Wettduelle gesperrt
+- **Verbessert:** XP-Automat: bleibt unten im Kanal, erledigte Duelle und Wettduelle werden aufgeräumt (je Server schaltbar)
+- **Verbessert:** Wettduell: die Lügner-Markierung 🤥 bleibt 7 statt 15 Tage
+- **Verbessert:** Vote-Belohnungen: Bonus-XP nur auf Servern mit eingeschaltetem Level-System, Cookie legt die Voter-Rolle ohne Rechte an und gibt dem Team Bescheid, wenn er sie nicht vergeben kann
+- **Verbessert:** Befehlsliste mit vollem Befehlsnamen und einheitlichen Beschreibungen, XP-Events werden erst nach Rückfrage gelöscht
+- **Verbessert:** Upgrade: an der Kasse stehen alle freigeschalteten Zahlungsarten zur Auswahl
+- **Behoben:** top.gg-Votes: XP und Danke-Nachricht kamen manchmal doppelt
+- **Behoben:** Wettduell: Zurückziehen funktionierte nicht
+- **Behoben:** Nachrichten-Log: gelöschte Nachrichten von Cookie und Webhooks wurden als „Inhalt unbekannt“ geloggt
+
 ## 3.2 · 26.11.2026 · XP-Automat, Schatztruhen, Wettduell & Booster
 
 - **Neu:** Level-System: Schatztruhen. Ab und zu taucht eine Truhe auf, wer sie zuerst öffnet, bekommt XP. Mit Ping-Rolle, seltenen goldenen Truhen und einer Pause für Gewinner. Server-Owner können Truhen auch gezielt in einem Kanal oder zu einem Zeitpunkt auslösen, bis 30 Tage im Voraus
