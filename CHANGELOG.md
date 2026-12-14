@@ -2,6 +2,35 @@
 
 Alle Updates von Cookie, neueste zuerst. Auch in Discord mit `/changelog` und in Cookie-News.
 
+## 3.4 · 14.12.2026 · XP-Klau, Tic-Tac-Toe, MiniCookie & neues Dashboard
+
+- **Neu:** Dashboard: jedes Modul öffnet sich als eigene Seite mit Inhaltsverzeichnis, Seitenleiste mit allen Modulen und Suche mit Vorschlägen, im Modul und über alle Module. Kacheln sind direkt klickbar, Speichern erscheint nur bei Änderungen
+- **Neu:** Dashboard: Cookie hilft. Die Katze sitzt unten links, beantwortet Fragen, findet Einstellungen, richtet den Server mit Vorlagen ein und zeigt, was noch fehlt
+- **Neu:** Level-System: XP-Klau gegen AFK-Farmen. Im eingestellten Zeitfenster schaut Cookie in Sprachkanälen mit 1 oder 2 Leuten vorbei, wer nicht klickt, verliert XP an den Gemeinschaftspot und landet auf Wunsch im AFK-Kanal. Server-Owner können die Kontrolle auch von Hand auslösen
+- **Neu:** XP-Spiele: Roulette und Höher oder Tiefer (Pro) und Rubbellos am Automaten
+- **Neu:** XP-Spiele: XP zahlen mit `/xpzahlen`. Mitglieder schicken sich XP, Gebühren gehen in den Gemeinschaftspot, Rückgängig bis 48 Stunden
+- **Neu:** XP-Spiele: Gemeinschaftspot mit Verlosung per Teilnahme-Knopf, von Hand, wöchentlich, monatlich oder ab einem Betrag, mit 1 bis 5 Gewinnern
+- **Neu:** XP-Spiele: Spielpause für 1, 7 oder 30 Tage, die man sich selbst setzt. Sie gilt für Automat und Wettduelle und lässt sich nur verlängern
+- **Neu:** XP-Spiele: Wirtschafts-Übersicht im Dashboard mit Einsätzen, Auszahlungen, Gebühren und Pot je Spiel und Zeitraum
+- **Neu:** Spiele (vorher Fun): Tic-Tac-Toe gegen Cookie in drei Stufen oder als Duell gegen Mitglieder, mit Serie und Bestenliste
+- **Neu:** Spiele: 8-Ball und Schere Stein Papier neu gezeichnet, Schere Stein Papier auch als Duell, Bestenlisten je Server, auch im Dashboard
+- **Neu:** Musik: MiniCookie, ein zweiter Bot für einen zweiten Sprachkanal, von Cookie gesteuert und im Dashboard sichtbar
+- **Neu:** Musik: Song, Warteschlange und Lautstärke überstehen einen Neustart, danach spielt Cookie an der alten Stelle weiter
+- **Neu:** Spieleabend: Zusammenfassung, „Komme später“, Discord-Event, Sprachkanal, Ergebnis-Knöpfe und Statistik
+- **Neu:** Moderation: Verwarnen, Timeout, Kick und Bann direkt im Dashboard beim Mitglied, mit denselben Rechten wie `/mod`
+- **Neu:** Feiertage: Cookie meldet sich zu Nikolaus, Weihnachten, Silvester, Ostern und Halloween mit eigenem Bild
+- **Verbessert:** Cookie hat ein neues Gesicht, als Emoji in Discord und im Dashboard
+- **Verbessert:** Musik: das Panel bleibt unten im Kanal, Cookie verlässt den Sprachkanal nach 2 Minuten ohne Zuhörer, Ansagen laufen mit voller Lautstärke über der Musik
+- **Verbessert:** Wettduell: Schutz gegen XP-Schieben mit höchstens 5 Duellen pro Paar am Tag und Mindestalter für Konto und Mitgliedschaft, Lügner-Markierung beim Entscheiden wählbar, Ergebnis mit Ping
+- **Verbessert:** Zuschauerwetten sind standardmäßig 5 statt 10 Minuten offen
+- **Verbessert:** Moderation: feste Spitznamen lassen sich beim Aufheben auch entfernen
+- **Verbessert:** Automat: verständlichere Texte, Spielerklärung vor der Einsatzwahl und Blackjack deutlich schneller
+- **Behoben:** Spiele: Klicks endeten manchmal mit „Interaktion fehlgeschlagen“
+- **Behoben:** Blackjack: Cookie reagierte manchmal nicht, Doppelklicks zogen doppelt
+- **Behoben:** Rubbellos: nach dem ersten Aufdecken ließ sich nicht weiterrubbeln
+- **Behoben:** Musik: verständliche Fehlermeldung statt technischem Fehler, bessere Ersatzsuche
+- **Behoben:** Dashboard: Gemeinschaftspot, XP zahlen und Sanktionen ließen sich nicht laden, die Einladungs-Rangliste fehlte
+
 ## 3.3 · 04.12.2026 · Ticket-Bewertungen, Blackjack & Einspruch gegen Bann
 
 - **Neu:** Tickets: Frage „Gelöst?“ an den Ersteller. Ja schließt das Ticket, Nein holt das Team zurück, ohne Antwort schließt Cookie nach einer pro Panel einstellbaren Wartezeit
