@@ -2,6 +2,31 @@
 
 Alle Updates von Cookie, neueste zuerst. Auch in Discord mit `/changelog` und in Cookie-News.
 
+## 3.5 · 28.12.2026 · Gewinnspiele, Umfragen, Erinnerungen & neue Startseite
+
+- **Neu:** Gewinnspiele: `/gewinnspiel` mit Knopf zum Mitmachen, Bedingungen, Extralosen, geplantem Start und neuem Auslosen
+- **Neu:** Umfragen: `/umfrage` mit bis zu 10 Antworten, Balken, Mehrfachwahl, anonym und Ende nach Zeit
+- **Neu:** Vorschläge: Mitglieder reichen mit `/vorschlag` ein und stimmen mit 👍/👎 ab, das Team entscheidet mit Grund
+- **Neu:** Highlights: Nachrichten mit genug ⭐ landen im Highlight-Kanal, Emoji und Grenze einstellbar
+- **Neu:** Erinnerungen: mit `/erinnerung` einmal, täglich oder wöchentlich, per Privatnachricht oder im Kanal
+- **Neu:** Emojis & Sticker: eigene hochladen, umbenennen und löschen, dazu Cookies Gesichter mit einem Klick installieren, mit `/emojis` oder im Dashboard
+- **Neu:** XP-Spiele: Cookie stupst auf Wunsch aktive Mitglieder mit frechen Sprüchen an den Automaten. Jeder kann sich davon abmelden
+- **Neu:** Statistik: Wochenbericht, Vergleich zum Zeitraum davor, „Bleiben Neue?“ und Export als CSV
+- **Neu:** Tickets: pro Panel einstellbar, in welcher Discord-Kategorie neue Tickets entstehen
+- **Neu:** Rechte-Prüfung: `/rechte` und das Dashboard zeigen, welche Rechte Cookie für deine Module fehlen
+- **Neu:** Datenschutz: mit `/meinedaten` löscht jedes Mitglied selbst, was Cookie gespeichert hat. Verlässt Cookie einen Server, werden dessen Daten nach 30 Tagen gelöscht
+- **Neu:** Pro: eigene Abos im Dashboard unter „Meine Abos“ verwalten und kündigen, mit Bestätigung per E-Mail
+- **Verbessert:** Dashboard: neue Startseite mit Kennzahlen, offenen Punkten und letzten Änderungen, Modul-Leiste, einheitliche Optik in der Farbe des Server-Logos und feste Leiste am Handy
+- **Verbessert:** Sicherheit: Cookie braucht beim Einladen kein Administrator-Recht mehr. Rollen, die Cookie vergibt, können nicht mehr Rechte haben als die Person, die sie einstellt
+- **Verbessert:** Sicherheit: Anmeldungen im Dashboard werden verschlüsselt gespeichert, beim Abmelden endet auch der Zugang zu Discord
+- **Verbessert:** Moderation im Dashboard: Aufräumen, Notizen und Fälle brauchen dieselben Rechte wie `/mod`
+- **Verbessert:** Tickets: Server-Emojis und zusammengesetzte Emojis gehen jetzt auch bei Kategorien, Texte zeigen die gewählte Kategorie statt „Support“
+- **Behoben:** Tickets: nach dem Bearbeiten blieb die Panel-Nachricht in Discord unverändert, beim Verschieben gingen Farbe und Knopf-Stil verloren
+- **Behoben:** Tickets: über ein Panel ohne Kategorien ließ sich manchmal kein Ticket erstellen
+- **Behoben:** Tickets: nach dem Bewerten fehlten Bestätigung und Kommentar-Knopf, bei „Noch nicht gelöst“ bekam das Team keinen Hinweis
+- **Behoben:** Dashboard: größere Bilder für Profil und Emojis ließen sich nicht hochladen
+- **Behoben:** Dashboard: zu lange Texte in Einstellungen wurden ohne Hinweis nicht gespeichert, jetzt sagt das Dashboard, welches Feld zu lang ist
+
 ## 3.4 · 14.12.2026 · XP-Klau, Tic-Tac-Toe, MiniCookie & neues Dashboard
 
 - **Neu:** Dashboard: jedes Modul öffnet sich als eigene Seite mit Inhaltsverzeichnis, Seitenleiste mit allen Modulen und Suche mit Vorschlägen, im Modul und über alle Module. Kacheln sind direkt klickbar, Speichern erscheint nur bei Änderungen
